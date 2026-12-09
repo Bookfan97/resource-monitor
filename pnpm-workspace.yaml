@@ -1,2 +1,10 @@
 allowBuilds:
   esbuild: set this to true or false
+
+overrides:
+  source-map-js: "1.2.2"
+  baseline-browser-mapping: "2.11.0"
+  browserslist: "4.28.7"
+  postcss: "8.5.23"
+  "@babel/core": "7.29.6"
+  esbuild: "0.28.1"
